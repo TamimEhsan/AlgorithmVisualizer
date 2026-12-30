@@ -13,6 +13,7 @@ export function CustomSlider({ title, onChange, min, max, step, defaultValue, di
       <div className="space-y-2">
       <label className="text-sm font-medium whitespace-nowrap">{title}</label>
       <Slider
+        thumbLabel={title}
         value={[value]}
         onValueChange={onChangeCover}
         min={min}
